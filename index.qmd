@@ -49,5 +49,5 @@ it themselves. No programming or statistics background is needed.
 
 ::: {.key-findings}
 **Certificate** — participants who attend at least 4 of 5 sessions and submit the final
-assignment receive a Neudata certificate of completion. See [Certificate](certificate.qmd).
+assignment receive a Chisqor certificate of completion. See [Certificate](certificate.qmd).
 :::

@@ -1,14 +1,14 @@
 /*-- scss:defaults --*/
 
-// Neudata palette (matches the Beamer and PowerPoint templates)
-$neudata-teal: #0D7377;        // slide titles (PowerPoint title teal)
-$neudata-deep-teal: #055F56;   // logo teal
-$neudata-blue: #0070C0;        // notes / alerts
-$neudata-navy: #04242F;
-$neudata-logo-blue: #0B376C;
-$neudata-mist: #EAF2F5;
-$neudata-grey: #8A99A3;
-$neudata-ink: #1A1A1A;
+// Chisqor palette (matches the Beamer and PowerPoint templates)
+$chisqor-teal: #0D7377;        // slide titles (PowerPoint title teal)
+$chisqor-deep-teal: #055F56;   // logo teal
+$chisqor-blue: #0070C0;        // notes / alerts
+$chisqor-navy: #04242F;
+$chisqor-logo-blue: #0B376C;
+$chisqor-mist: #EAF2F5;
+$chisqor-grey: #8A99A3;
+$chisqor-ink: #1A1A1A;
 
 // Century Gothic as in the PowerPoint template, with close fallbacks
 $font-family-sans-serif: "Century Gothic", "URW Gothic", "TeX Gyre Adventor", "Avenir Next", "Segoe UI", Arial, sans-serif;
@@ -16,9 +16,9 @@ $presentation-heading-font: $font-family-sans-serif;
 $font-family-monospace: Consolas, "SFMono-Regular", Menlo, "DejaVu Sans Mono", monospace;
 
 $body-bg: #FFFFFF;
-$body-color: $neudata-ink;
-$link-color: $neudata-blue;
-$presentation-heading-color: $neudata-teal;
+$body-color: $chisqor-ink;
+$link-color: $chisqor-blue;
+$presentation-heading-color: $chisqor-teal;
 $presentation-heading-font-weight: 700;
 $presentation-heading-text-transform: none;
 $presentation-heading-letter-spacing: normal;
@@ -27,12 +27,12 @@ $presentation-h1-font-size: 2.2em;
 $presentation-h2-font-size: 1.45em;
 $presentation-h3-font-size: 1.1em;
 $presentation-line-height: 1.35;
-$code-block-bg: $neudata-mist;
-$code-block-border-color: $neudata-teal;
-$code-color: $neudata-logo-blue;
-$callout-color-note: $neudata-blue;
-$callout-color-tip: $neudata-deep-teal;
-$selection-bg: rgba($neudata-teal, 0.25);
+$code-block-bg: $chisqor-mist;
+$code-block-border-color: $chisqor-teal;
+$code-color: $chisqor-logo-blue;
+$callout-color-note: $chisqor-blue;
+$callout-color-tip: $chisqor-deep-teal;
+$selection-bg: rgba($chisqor-teal, 0.25);
 
 /*-- scss:rules --*/
 
@@ -44,17 +44,17 @@ $selection-bg: rgba($neudata-teal, 0.25);
 .reveal .slides section > h2 {
   margin-bottom: 0.6em;
   padding-bottom: 0.18em;
-  border-bottom: 2px solid $neudata-teal;
+  border-bottom: 2px solid $chisqor-teal;
 }
 .reveal .slides h3 {
-  color: $neudata-teal;
+  color: $chisqor-teal;
   margin-top: 0.5em;
   margin-bottom: 0.2em;
 }
 
 // Bullets in teal
-.reveal ul li::marker { color: $neudata-teal; }
-.reveal ol li::marker { color: $neudata-teal; font-weight: 700; }
+.reveal ul li::marker { color: $chisqor-teal; }
+.reveal ol li::marker { color: $chisqor-teal; font-weight: 700; }
 
 // ---- Footer: logo bottom-left, tagline centred, slide number bottom-right ----
 .reveal .slide-logo {
@@ -64,12 +64,12 @@ $selection-bg: rgba($neudata-teal, 0.25);
   bottom: 10px;
 }
 .reveal .footer {
-  color: $neudata-teal;
+  color: $chisqor-teal;
   font-size: 0.5em;
   bottom: 18px;
 }
 .reveal .slide-number {
-  color: $neudata-grey;
+  color: $chisqor-grey;
   background: transparent;
   font-size: 0.5em;
   right: 24px !important;
@@ -77,32 +77,32 @@ $selection-bg: rgba($neudata-teal, 0.25);
 }
 
 // ---- Title slide -----------------------------------------------------------------
-.reveal .slides section.neudata-title-slide {
+.reveal .slides section.chisqor-title-slide {
   height: 100%;
   text-align: center;
 
-  .neudata-title-block {
+  .chisqor-title-block {
     position: absolute;
     top: 18%;
     left: 8%;
     right: 8%;
   }
   h1.title {
-    color: $neudata-teal;
+    color: $chisqor-teal;
     font-size: 2.3em;
     font-weight: 700;
     margin-bottom: 0.15em;
   }
   .subtitle {
-    color: $neudata-navy;
+    color: $chisqor-navy;
     font-size: 1.05em;
     font-weight: 700;
   }
-  .neudata-presenters {
+  .chisqor-presenters {
     margin-top: 1.6em;
-    p { margin: 0.15em 0; font-size: 0.95em; color: $neudata-ink; }
+    p { margin: 0.15em 0; font-size: 0.95em; color: $chisqor-ink; }
   }
-  .neudata-title-logo {
+  .chisqor-title-logo {
     position: absolute;
     left: 2.5%;
     bottom: 3%;
@@ -120,12 +120,12 @@ $selection-bg: rgba($neudata-teal, 0.25);
 }
 
 // Hide the small corner logo, footer and number on the title slide
-.reveal:has(section.neudata-title-slide.present) .slide-logo,
-.reveal:has(section.neudata-title-slide.present) .footer,
-.reveal:has(section.neudata-title-slide.present) .slide-number { display: none !important; }
+.reveal:has(section.chisqor-title-slide.present) .slide-logo,
+.reveal:has(section.chisqor-title-slide.present) .footer,
+.reveal:has(section.chisqor-title-slide.present) .slide-number { display: none !important; }
 
 // ---- Section dividers (# Heading) -------------------------------------------------
-.reveal .slides section.neudata-section {
+.reveal .slides section.chisqor-section {
   height: 100%;
 
   h1 {
@@ -135,10 +135,10 @@ $selection-bg: rgba($neudata-teal, 0.25);
     width: 55%;
     margin: 0;
     text-align: left;
-    color: $neudata-teal;
+    color: $chisqor-teal;
     font-size: 2.1em;
   }
-  .neudata-section-art {
+  .chisqor-section-art {
     position: absolute;
     left: 6%;
     top: 30%;
@@ -146,39 +146,39 @@ $selection-bg: rgba($neudata-teal, 0.25);
     align-items: center;
     gap: 70px;
   }
-  .neudata-section-logo { height: 220px; margin: 0; }
-  .neudata-section-rule {
+  .chisqor-section-logo { height: 220px; margin: 0; }
+  .chisqor-section-rule {
     display: block;
     width: 4px;
     height: 270px;
-    background: $neudata-teal;
+    background: $chisqor-teal;
   }
-  .neudata-section-number {
+  .chisqor-section-number {
     position: absolute;
     left: 41%;
     top: 55%;
     margin: 0;
-    color: $neudata-grey;
+    color: $chisqor-grey;
     font-size: 0.75em;
   }
 }
-.reveal:has(section.neudata-section.present) .slide-logo { display: none !important; }
+.reveal:has(section.chisqor-section.present) .slide-logo { display: none !important; }
 
 // ---- Closing copyright slide --------------------------------------------------------
-.reveal .slides section.neudata-copyright-slide {
+.reveal .slides section.chisqor-copyright-slide {
   h2 { display: none; }
-  .neudata-copyright-logo {
+  .chisqor-copyright-logo {
     display: block;
     height: 280px;
     margin: 0 auto 0.6em;
   }
-  .neudata-copyright-title {
-    color: $neudata-blue;
+  .chisqor-copyright-title {
+    color: $chisqor-blue;
     font-weight: 700;
     font-size: 0.95em;
     margin: 0 8% 0.4em;
   }
-  .neudata-copyright-text {
+  .chisqor-copyright-text {
     margin: 0 8%;
     p {
       font-family: $font-family-monospace;
@@ -189,40 +189,40 @@ $selection-bg: rgba($neudata-teal, 0.25);
     }
   }
 }
-.reveal:has(section.neudata-copyright-slide.present) .slide-logo { display: none !important; }
+.reveal:has(section.chisqor-copyright-slide.present) .slide-logo { display: none !important; }
 
 // ---- Building blocks -----------------------------------------------------------------
-// Big number:  [16,293]{.neudata-stat} with a label line below
-.reveal .neudata-stat {
+// Big number:  [16,293]{.chisqor-stat} with a label line below
+.reveal .chisqor-stat {
   display: block;
   font-size: 2.4em;
   font-weight: 700;
-  color: $neudata-teal;
+  color: $chisqor-teal;
   line-height: 1.1;
 }
-.reveal .neudata-stat-label {
+.reveal .chisqor-stat-label {
   display: block;
-  color: $neudata-grey;
+  color: $chisqor-grey;
   font-size: 0.65em;
 }
 // Key-findings box:  ::: {.key-findings}
 .reveal .key-findings {
-  background: $neudata-mist;
-  border-left: 8px solid $neudata-deep-teal;
+  background: $chisqor-mist;
+  border-left: 8px solid $chisqor-deep-teal;
   padding: 0.5em 0.8em;
   border-radius: 0 8px 8px 0;
   > :last-child { margin-bottom: 0; }
 }
 // Blue note text, as in the PowerPoint "Title and Notes" layout
-.reveal .neudata-note { color: $neudata-blue; }
+.reveal .chisqor-note { color: $chisqor-blue; }
 
 // Tables: navy header row, striped body
 .reveal table {
   font-size: 0.75em;
   thead th {
-    background: $neudata-navy;
+    background: $chisqor-navy;
     color: #fff;
     border-bottom: none;
   }
-  tbody tr:nth-child(even) { background: $neudata-mist; }
+  tbody tr:nth-child(even) { background: $chisqor-mist; }
 }

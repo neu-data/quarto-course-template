@@ -7,15 +7,15 @@ execute:
 
 website:
   title: "Course Title"
-  description: "A hands-on Neudata training course."
+  description: "A hands-on Chisqor training course."
   site-url: "https://neu-data.github.io/course-name/"
   repo-url: "https://github.com/neu-data/course-name"
-  favicon: images/neudata-logo.png
+  favicon: images/chisqor-logo.png
   search: true
   page-navigation: true
   navbar:
-    logo: images/neudata-logo.png
-    logo-alt: "Neudata Consulting Ltd"
+    logo: images/chisqor-logo.png
+    logo-alt: "Chisqor Consulting Ltd"
     title: "Course Title"
     background: "#04242F"
     foreground: "#FFFFFF"
@@ -38,15 +38,15 @@ website:
         text: Certificate
     right:
       - icon: globe
-        href: https://www.neu-data.com
-        aria-label: Neudata website
+        href: https://chisqor.com
+        aria-label: Chisqor website
       - icon: github
         href: https://github.com/neu-data
-        aria-label: Neudata on GitHub
+        aria-label: Chisqor on GitHub
   page-footer:
-    left: "**Neudata Consulting Ltd** · *Insight. Impact. Innovation.*"
-    center: "Neudata | #ClearDataClearImpact"
-    right: "[www.neu-data.com](https://www.neu-data.com) · [contact@neu-data.com](mailto:contact@neu-data.com)"
+    left: "**Chisqor Consulting Ltd** · *Insight. Impact. Innovation.*"
+    center: "Chisqor | #ClearDataClearImpact"
+    right: "[chisqor.com](https://chisqor.com) · [info@chisqor.com](mailto:info@chisqor.com)"
 
 format:
   html:

@@ -1,4 +1,4 @@
-# Neudata · publish the course website to GitHub Pages
+# Chisqor · publish the course website to GitHub Pages
 # Settings → Pages → Source: GitHub Actions
 # Code results come from the committed _freeze/ folder, so R is not needed here.
 # Only the PARTICIPANT site is published; solutions (instructor profile) never are.

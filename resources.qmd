@@ -14,9 +14,9 @@ title: "Resources"
 ## Getting help
 
 - During the course: ask in the session chat or the course group.
-- After the course: email [contact@neu-data.com](mailto:contact@neu-data.com).
+- After the course: email [info@chisqor.com](mailto:info@chisqor.com).
 
-## About Neudata
+## About Chisqor
 
-Neudata Consulting Ltd provides data science, biostatistics and research analytics consulting and
-training. Visit [www.neu-data.com](https://www.neu-data.com) for more courses.
+Chisqor Consulting Ltd provides data science, biostatistics and research analytics consulting and
+training. Visit [chisqor.com](https://chisqor.com) for more courses.

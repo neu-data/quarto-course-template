@@ -28,7 +28,7 @@ tapply(patients$bmi, patients$sex, median)
 
 ::: {.callout-note .exercise}
 ## Exercise 2
-Draw a histogram of `age`, filled in Neudata teal (`"#055F56"`).
+Draw a histogram of `age`, filled in Chisqor teal (`"#055F56"`).
 :::
 
 ::: {.content-visible when-profile="instructor"}

@@ -1,34 +1,34 @@
 /*-- scss:defaults --*/
 
-$neudata-teal: #055F56;
-$neudata-ppt-teal: #0D7377;
-$neudata-navy: #04242F;
-$neudata-blue: #0B376C;
-$neudata-note-blue: #0070C0;
-$neudata-mist: #EAF2F5;
-$neudata-grey: #8A99A3;
+$chisqor-teal: #055F56;
+$chisqor-ppt-teal: #0D7377;
+$chisqor-navy: #04242F;
+$chisqor-blue: #0B376C;
+$chisqor-note-blue: #0070C0;
+$chisqor-mist: #EAF2F5;
+$chisqor-grey: #8A99A3;
 
-$primary: $neudata-teal;
-$secondary: $neudata-blue;
-$info: $neudata-note-blue;
-$success: $neudata-teal;
+$primary: $chisqor-teal;
+$secondary: $chisqor-blue;
+$info: $chisqor-note-blue;
+$success: $chisqor-teal;
 $body-color: #1F2D33;
-$link-color: $neudata-blue;
-$headings-color: $neudata-navy;
+$link-color: $chisqor-blue;
+$headings-color: $chisqor-navy;
 $headings-font-weight: 700;
 $font-family-sans-serif: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 $headings-font-family: "Century Gothic", "URW Gothic", "Avenir Next", "Segoe UI", Arial, sans-serif;
 $font-family-monospace: Consolas, "SFMono-Regular", Menlo, monospace;
-$code-color: $neudata-blue;
-$navbar-bg: $neudata-navy;
-$footer-bg: $neudata-navy;
+$code-color: $chisqor-blue;
+$navbar-bg: $chisqor-navy;
+$footer-bg: $chisqor-navy;
 $footer-fg: #FFFFFF;
-$toc-active-border: $neudata-teal;
+$toc-active-border: $chisqor-teal;
 
 /*-- scss:rules --*/
 
 .navbar {
-  border-bottom: 4px solid $neudata-teal;
+  border-bottom: 4px solid $chisqor-teal;
   .navbar-logo {
     background: #fff;
     border-radius: 6px;
@@ -38,15 +38,15 @@ $toc-active-border: $neudata-teal;
 }
 
 h2 {
-  border-bottom: 2px solid $neudata-teal;
+  border-bottom: 2px solid $chisqor-teal;
   padding-bottom: 0.3rem;
   margin-top: 2rem;
 }
-h3 { color: $neudata-blue; }
+h3 { color: $chisqor-blue; }
 
 // Home page hero banner
 .course-hero {
-  background: linear-gradient(120deg, $neudata-navy 0%, $neudata-blue 70%, $neudata-teal 100%);
+  background: linear-gradient(120deg, $chisqor-navy 0%, $chisqor-blue 70%, $chisqor-teal 100%);
   color: #fff;
   border-radius: 10px;
   padding: 2.2rem 2rem;
@@ -73,19 +73,19 @@ h3 { color: $neudata-blue; }
   gap: 0.9rem;
   margin: 1rem 0 1.5rem;
   > div {
-    background: $neudata-mist;
-    border-left: 5px solid $neudata-teal;
+    background: $chisqor-mist;
+    border-left: 5px solid $chisqor-teal;
     border-radius: 0 8px 8px 0;
     padding: 0.7rem 0.9rem;
   }
-  strong { display: block; color: $neudata-navy; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  strong { display: block; color: $chisqor-navy; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
   span { font-size: 1.05rem; }
 }
 
 // Session cards on the schedule
 .session-card {
-  border: 1px solid rgba($neudata-navy, 0.12);
-  border-left: 6px solid $neudata-teal;
+  border: 1px solid rgba($chisqor-navy, 0.12);
+  border-left: 6px solid $chisqor-teal;
   border-radius: 0 10px 10px 0;
   padding: 0.9rem 1.1rem;
   margin-bottom: 1rem;
@@ -94,25 +94,25 @@ h3 { color: $neudata-blue; }
 
 // Tables
 .table thead th, table thead th {
-  background: $neudata-navy;
+  background: $chisqor-navy;
   color: #fff;
   border-bottom: none;
 }
-.table tbody tr:nth-child(even), table tbody tr:nth-child(even) { background: rgba($neudata-mist, 0.7); }
+.table tbody tr:nth-child(even), table tbody tr:nth-child(even) { background: rgba($chisqor-mist, 0.7); }
 
 // Exercises and solutions
-.callout.exercise, .callout-note.exercise { border-left-color: $neudata-blue !important; }
+.callout.exercise, .callout-note.exercise { border-left-color: $chisqor-blue !important; }
 .solution {
-  border-left: 5px solid $neudata-teal;
-  background: $neudata-mist;
+  border-left: 5px solid $chisqor-teal;
+  background: $chisqor-mist;
   padding: 0.6rem 1rem;
   border-radius: 0 8px 8px 0;
   margin-bottom: 1rem;
 }
 
 .key-findings {
-  background: $neudata-mist;
-  border-left: 6px solid $neudata-teal;
+  background: $chisqor-mist;
+  border-left: 6px solid $chisqor-teal;
   padding: 1rem 1.25rem;
   border-radius: 0 6px 6px 0;
   margin: 1.5rem 0;
@@ -120,6 +120,6 @@ h3 { color: $neudata-blue; }
 }
 
 .nav-footer {
-  border-top: 4px solid $neudata-teal;
+  border-top: 4px solid $chisqor-teal;
   a { color: #9FD3CB; }
 }

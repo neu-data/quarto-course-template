@@ -8,7 +8,7 @@ title: "Session 2 · Describing data"
 
 - Summarise continuous and categorical variables
 - Build a "Table 1" of participant characteristics
-- Make clear figures with ggplot2 in the Neudata palette
+- Make clear figures with ggplot2 in the Chisqor palette
 
 ## Materials
 

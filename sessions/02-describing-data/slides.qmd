@@ -2,10 +2,10 @@
 title: "Describing data"
 subtitle: "Session 2"
 author: "Trainer Name, Senior Biostatistician"
-institute: "Neudata Consulting Ltd"
+institute: "Chisqor Consulting Ltd"
 date: today
 date-format: "DD-MM-YYYY"
-format: neudata-revealjs
+format: chisqor-revealjs
 ---
 
 ```{r}
